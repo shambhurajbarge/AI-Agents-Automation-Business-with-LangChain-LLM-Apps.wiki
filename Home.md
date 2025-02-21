@@ -23,3 +23,9 @@ Or
 * > 1,500 words ~= 2048 tokens
 
 ***
+
+**AI Platforms:**
+* vector shift
+* lang chain
+* lang flow
+* langwise
